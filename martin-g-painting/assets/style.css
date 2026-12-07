@@ -1,0 +1,436 @@
+/* Martin G Painting LLC — sample site built by WisePath Business Automation.
+   PROSPECT BRAND LEADS (Scott, Dec 5, 2026): Martin G Painting's own colors
+   and logo, from their live site martin-g-painting-llc.com and their Instagram
+   profile, checked Dec 5, 2026. Hex codes are visual estimates from that
+   browser check, NOT measured CSS values from their site.
+   Martin palette: warm cream #F7F3EC, near-black #111111, copper/tan #B07A4A,
+   button tan #B98A5E, dark teal-green #1E4A3C, dark brown #1C1714,
+   orange #F58220, stars #F28C28.
+   WisePath appears ONLY as builder: the gold sample banner and the navy
+   footer, in WisePath navy #25374B / gold #D49A35 / cream #FAF8F5.
+   Text in Raleway; the prospect's exact font family could not be determined. */
+
+@font-face {
+  font-family: "Raleway";
+  src: url("Raleway.ttf") format("truetype-variations");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+* { box-sizing: border-box; }
+
+/* --- Responsive images (the standard: Bootstrap img-fluid / Tailwind) ---
+   No image is ever wider than its container, and height stays proportional,
+   so an image can never stand several phone screens tall (Scott, Dec 5,
+   2026: one town photo took almost 3 full screens to scroll past on his
+   phone). Every photo below also gets its own display box with a fixed
+   aspect ratio and object-fit: cover, so the crop is decided by CSS, not
+   by the file's own portrait or landscape shape. */
+img { max-width: 100%; height: auto; display: block; }
+
+body {
+  margin: 0;
+  font-family: "Raleway", "Helvetica Neue", Arial, sans-serif;
+  background: #F7F3EC;
+  color: #1A1A1A;
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+/* --- Sample banner: WisePath builder mark, on every page --- */
+.sample-banner {
+  background: #D49A35;
+  color: #25374B;
+  text-align: center;
+  font-weight: 800;
+  font-size: 14px;
+  line-height: 1.45;
+  padding: 10px 16px;
+  letter-spacing: 0.02em;
+}
+.sample-banner span { display: block; font-weight: 600; font-size: 13px; }
+
+/* --- Header: Martin G Painting brand --- */
+.site-header { background: #1C1714; color: #F7F3EC; }
+.header-inner {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 20px 20px 0;
+}
+.brand-row {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.brand-logo {
+  width: 84px;
+  height: 84px;
+  flex: 0 0 auto;
+  display: block;
+}
+.brand-text { min-width: 0; }
+.business-name {
+  margin: 0;
+  font-size: 30px;
+  font-weight: 800;
+  line-height: 1.2;
+  color: #FFFFFF;
+}
+.business-name a { color: #FFFFFF; text-decoration: none; }
+.tagline { margin: 4px 0 0; color: #F28C28; font-weight: 700; font-size: 16px; }
+.header-contact { margin: 14px 0 0; font-size: 16px; }
+.header-contact a { color: #F7F3EC; }
+
+/* --- Hamburger button: tablet and mobile only --- */
+.nav-toggle {
+  display: none;
+  align-items: center;
+  gap: 8px;
+  margin: 14px 0 0;
+  padding: 10px 16px;
+  min-height: 48px;
+  background: transparent;
+  color: #F7F3EC;
+  border: 2px solid #F7F3EC;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 800;
+  cursor: pointer;
+}
+.nav-toggle:hover, .nav-toggle:focus { border-color: #F28C28; color: #F28C28; }
+
+/* --- Main nav: full tab row on desktop only --- */
+.nav { display: flex; flex-wrap: wrap; gap: 4px 22px; margin: 16px 0 0; padding: 0 0 14px; }
+.nav a {
+  color: #F7F3EC;
+  font-weight: 700;
+  font-size: 15px;
+  text-decoration: none;
+  padding: 8px 2px;
+  border-bottom: 3px solid transparent;
+}
+.nav a:hover, .nav a:focus { border-bottom-color: #F28C28; color: #F28C28; }
+.nav a[aria-current="page"] { border-bottom-color: #F28C28; color: #F28C28; }
+
+/* --- Layout --- */
+main { max-width: 1080px; margin: 0 auto; padding: 28px 20px 40px; }
+h1 { font-size: 34px; line-height: 1.2; font-weight: 800; margin: 0 0 12px; color: #111111; }
+h2 { font-size: 25px; line-height: 1.3; font-weight: 800; margin: 34px 0 10px; color: #111111; }
+h3 { font-size: 20px; font-weight: 800; margin: 22px 0 6px; color: #111111; }
+p { margin: 0 0 14px; }
+ul { margin: 0 0 16px; padding-left: 22px; }
+li { margin-bottom: 8px; }
+a { color: #1E4A3C; }
+.lede { font-size: 19px; line-height: 1.55; }
+
+/* --- Town page photo: real job photo, never stock passed off as work ---
+   Fixed 4/3 box with object-fit: cover. The files are portrait (980x1307),
+   so without this the photo stood 960px tall at tablet width. Now it is
+   720x540 at most, 358x269 on a phone, cropped by CSS, never stretched. */
+.town-photo { margin: 8px 0 28px; }
+.town-photo img {
+  display: block;
+  width: 100%;
+  max-width: 720px;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  object-position: center;
+  max-height: 540px;
+  border-radius: 10px;
+  border: 1px solid #B07A4A;
+}
+.town-photo figcaption {
+  font-size: 15px;
+  color: #5C4A38;
+  margin-top: 8px;
+  max-width: 720px;
+}
+
+/* --- Hero (home): real finished-work photo, full-bleed inside the hero box --- */
+.hero {
+  position: relative;
+  overflow: hidden;
+  background: #1E4A3C;
+  color: #F7F3EC;
+  border-radius: 12px;
+  padding: 30px 26px;
+  margin: 0 0 28px;
+  min-height: 380px;
+  /* The hero photo is absolute and fills this box, so the box height is
+     set by the text, not the image. NEVER cap the hero height: with
+     justify-content: flex-end and overflow: hidden, a max-height cap
+     clips the heading's first line off the top on narrow screens, where
+     the text wraps taller (Scott, Dec 5, 2026). The box grows with its
+     text at every width. */
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+.hero-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  animation: hero-settle 1.4s ease-out both;
+}
+@keyframes hero-settle { from { transform: scale(1.05); } to { transform: scale(1); } }
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(28, 23, 20, 0.55) 0%, rgba(28, 23, 20, 0.55) 45%, rgba(30, 74, 60, 0.82) 100%);
+}
+.hero-inner { position: relative; z-index: 1; }
+.hero h1 { color: #F7F3EC; font-size: 36px; text-shadow: 0 1px 6px rgba(28, 23, 20, 0.6); }
+.hero .gold { color: #F5A623; }
+.hero p { color: #F7F3EC; }
+.hero .stars { color: #F5A623; font-weight: 800; }
+.hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 20px; }
+
+/* --- Buttons: big enough to tap --- */
+.btn {
+  display: inline-block;
+  min-height: 48px;
+  line-height: 48px;
+  padding: 0 22px;
+  border-radius: 8px;
+  font-weight: 800;
+  font-size: 17px;
+  text-decoration: none;
+  text-align: center;
+  border: 2px solid transparent;
+}
+.btn-gold { background: #B98A5E; color: #1C1714; }
+.btn-gold:hover, .btn-gold:focus { filter: brightness(1.08); }
+.btn-outline { background: transparent; color: #F7F3EC; border-color: #F7F3EC; }
+.btn-outline:hover, .btn-outline:focus { border-color: #F28C28; color: #F28C28; }
+.btn-navy { background: #1C1714; color: #F7F3EC; }
+.btn-navy:hover, .btn-navy:focus { filter: brightness(1.35); }
+
+/* --- Cards --- */
+.cards { display: grid; grid-template-columns: 1fr; gap: 16px; margin: 18px 0; }
+.card {
+  background: #FFFFFF;
+  border: 1px solid #B07A4A;
+  border-radius: 10px;
+  padding: 20px 22px;
+  overflow: hidden;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.card:hover { transform: translateY(-3px); box-shadow: 0 8px 20px rgba(28, 23, 20, 0.16); }
+/* Photo strip at the top of a service card: real job photo, cropped to a
+   steady 16/10 so the grid stays even and nothing shifts as images load. */
+.card-photo {
+  display: block;
+  width: calc(100% + 44px);
+  /* max-width: none is required here: the global img rule caps every image
+     at max-width: 100%, which clamps this bleed width back to the content
+     box, and the -22px left margin then leaves a white gap on the right
+     (Scott, Dec 5, 2026: gap on the right of every home photo). */
+  max-width: none;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  /* Guard cap: the widest card photo is 556px wide, so 16/10 gives 348px
+     tall; the cap only binds if the layout ever gets wider. */
+  max-height: 400px;
+  margin: -20px -22px 16px;
+}
+.card-photo-caption {
+  font-size: 14px;
+  color: #5C4A38;
+  margin: -8px 0 12px;
+}
+.card h2, .card h3 { margin-top: 0; font-size: 20px; font-weight: 800; }
+.card h2 .num, .card h3 .num {
+  display: inline-block;
+  background: #B98A5E;
+  color: #1C1714;
+  border-radius: 50%;
+  width: 30px; height: 30px;
+  line-height: 30px;
+  text-align: center;
+  font-size: 16px;
+  margin-right: 8px;
+}
+@media (min-width: 720px) {
+  .cards.two { grid-template-columns: 1fr 1fr; }
+  .cards.three { grid-template-columns: 1fr 1fr 1fr; }
+}
+
+/* --- Callout boxes --- */
+.callout {
+  background: #FFFFFF;
+  border-left: 6px solid #B07A4A;
+  border-radius: 0 10px 10px 0;
+  padding: 18px 22px;
+  margin: 22px 0;
+  box-shadow: 0 1px 4px rgba(28, 23, 20, 0.15);
+}
+.callout.navy { background: #1E4A3C; color: #F7F3EC; border-left-color: #B98A5E; }
+.callout.navy h2, .callout.navy h3 { color: #F7F3EC; }
+.callout.navy a { color: #F5A623; }
+.callout p:last-child { margin-bottom: 0; }
+
+/* --- Photo gallery strip: example of the past-work gallery a real site carries --- */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin-top: 16px;
+}
+.gallery img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  /* Guard cap: the widest gallery cell is 340px wide, so 4/3 gives 255px
+     tall; the cap only binds if the layout ever gets wider. */
+  max-height: 300px;
+  border-radius: 8px;
+  border: 1px solid #B07A4A;
+}
+
+/* --- Tasteful motion: fade and rise on scroll, gentle hover lift --- */
+/* Elements start hidden only when JS is running (html.js); without JS, or
+   with reduced motion, everything is simply visible. */
+html.js [data-reveal] {
+  opacity: 0;
+  transform: translateY(14px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+html.js [data-reveal].is-visible { opacity: 1; transform: none; }
+.btn { transition: transform 0.2s ease, filter 0.2s ease, border-color 0.2s ease, color 0.2s ease; }
+.btn:hover, .btn:focus { transform: translateY(-1px); }
+.nav-toggle { transition: border-color 0.2s ease, color 0.2s ease; }
+
+#quote { scroll-margin-top: 16px; }
+
+/* --- Quote form --- */
+.quote-form {
+  background: #FFFFFF;
+  border: 1px solid #B07A4A;
+  border-radius: 10px;
+  padding: 24px;
+  margin: 18px 0;
+}
+.quote-form label { display: block; font-weight: 700; margin: 14px 0 4px; }
+.quote-form label:first-of-type { margin-top: 0; }
+.quote-form input, .quote-form select, .quote-form textarea {
+  width: 100%;
+  font-family: inherit;
+  font-size: 17px;
+  color: #1A1A1A;
+  background: #FFFFFF;
+  border: 1px solid #1A1A1A;
+  border-radius: 6px;
+  padding: 12px;
+}
+.quote-form input:focus, .quote-form select:focus, .quote-form textarea:focus {
+  outline: 3px solid #B07A4A;
+  outline-offset: 1px;
+}
+.demo-note {
+  background: rgba(176, 122, 74, 0.15);
+  border: 1px dashed #B07A4A;
+  border-radius: 8px;
+  padding: 12px 16px;
+  font-size: 15px;
+  margin: 16px 0 0;
+}
+.form-done {
+  display: none;
+  background: #FFFFFF;
+  border: 2px solid #B07A4A;
+  border-radius: 8px;
+  padding: 14px 16px;
+  margin-top: 16px;
+}
+
+/* --- Facts row --- */
+.facts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 28px;
+  list-style: none;
+  padding: 0;
+  margin: 18px 0;
+}
+.facts li { margin: 0; font-weight: 700; }
+/* Darker copper here only: the lighter #B07A4A is 3.31:1 on cream, too low for small bold text. */
+.facts li span { color: #8A5A2B; }
+
+/* --- Footer: WisePath builder mark only --- */
+.site-footer { background: #25374B; color: #FAF8F5; margin-top: 20px; }
+.footer-inner { max-width: 1080px; margin: 0 auto; padding: 28px 20px; }
+.footer-inner a { color: #D49A35; }
+.footer-brand { display: flex; align-items: center; gap: 12px; margin-bottom: 10px; }
+.footer-brand img { width: 44px; height: auto; display: block; }
+.footer-brand .name { font-weight: 800; font-size: 18px; color: #FAF8F5; }
+.site-footer p { font-size: 15px; margin: 0 0 10px; }
+.site-footer .fine { color: rgba(250, 248, 245, 0.8); font-size: 13px; }
+.footer-nav { display: flex; flex-wrap: wrap; gap: 4px 16px; margin: 14px 0 0; }
+.footer-nav a { font-size: 15px; }
+
+/* --- Tablet and mobile: hamburger menu, no wrapping tab rows --- */
+@media (max-width: 899px) {
+  /* Smooth open/close: the menu unfolds instead of snapping in. */
+  .nav {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    max-height: 0;
+    overflow: hidden;
+    opacity: 0;
+    margin: 0;
+    padding: 0;
+    transition: max-height 0.3s ease, opacity 0.25s ease, padding 0.3s ease;
+  }
+  .nav.open {
+    max-height: 420px;
+    opacity: 1;
+    padding: 0 0 14px;
+  }
+  .nav a {
+    padding: 12px 2px;
+    border-bottom: 1px solid rgba(247, 243, 236, 0.18);
+  }
+  .nav a[aria-current="page"] {
+    border-bottom: 3px solid #F28C28;
+    color: #F28C28;
+  }
+  .nav-toggle { display: inline-flex; }
+}
+
+/* --- Reduced motion: a still page for users who ask for less motion --- */
+@media (prefers-reduced-motion: reduce) {
+  html.js [data-reveal] { opacity: 1; transform: none; transition: none; }
+  .hero-img { animation: none; }
+  .card, .btn, .nav-toggle, .nav { transition: none; }
+  .card:hover, .btn:hover, .btn:focus { transform: none; }
+}
+
+/* --- Small screens --- */
+@media (max-width: 560px) {
+  body { font-size: 16px; }
+  h1 { font-size: 29px; }
+  .hero h1 { font-size: 30px; }
+  h2 { font-size: 22px; }
+  .business-name { font-size: 25px; }
+  .brand-logo { width: 64px; height: 64px; }
+  .btn { width: 100%; }
+  /* Phone hero content (headline, lede, stars, two stacked full-width
+     buttons) needs about 525px at 390px wide and more on narrower screens,
+     where the text wraps taller. No height cap here: a cap with
+     justify-content: flex-end and overflow: hidden clips the heading's
+     first line off the top (Scott, Dec 5, 2026). The box grows with its
+     text; the photo fills whatever height results. */
+  .hero { padding: 24px 18px; min-height: 320px; }
+  .hero h1 { font-size: 30px; }
+  .gallery { gap: 6px; }
+  main { padding: 22px 16px 32px; }
+  .header-inner { padding: 16px 16px 0; }
+}
