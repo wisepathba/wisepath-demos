@@ -52,6 +52,7 @@ body {
   letter-spacing: 0.02em;
 }
 .sample-banner span { display: block; font-weight: 600; font-size: 13px; }
+.sample-banner a { color: inherit; }
 
 /* --- Header: D'Sano Concrete brand — white, like their own site --- */
 .site-header { background: #FFFFFF; color: #1A1A1A; }
@@ -384,6 +385,7 @@ html.js [data-reveal].is-visible { opacity: 1; transform: none; }
 .footer-brand { display: flex; align-items: center; gap: 12px; margin-bottom: 10px; }
 .footer-brand img { width: 44px; height: auto; display: block; }
 .footer-brand .name { font-weight: 800; font-size: 18px; color: #FAF8F5; }
+.footer-brand .name a { color: inherit; }
 .site-footer p { font-size: 15px; margin: 0 0 10px; }
 .site-footer .fine { color: rgba(250, 248, 245, 0.8); font-size: 13px; }
 .footer-nav { display: flex; flex-wrap: wrap; gap: 4px 16px; margin: 14px 0 0; }
