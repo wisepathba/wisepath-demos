@@ -54,7 +54,7 @@ body {
 .sample-banner span { display: block; font-weight: 600; font-size: 13px; }
 
 /* --- Header: D'Sano Concrete brand — white, like their own site --- */
-.site-header { background: #FFFFFF; color: #1A1A1A; border-bottom: 3px solid #D23E43; }
+.site-header { background: #FFFFFF; color: #1A1A1A; }
 .header-inner {
   max-width: 1080px;
   margin: 0 auto;
@@ -89,7 +89,7 @@ body {
   display: none;
   align-items: center;
   gap: 8px;
-  margin: 14px 0 0;
+  margin: 0 0 12px;
   padding: 10px 16px;
   min-height: 48px;
   background: transparent;
@@ -103,8 +103,21 @@ body {
 }
 .nav-toggle:hover, .nav-toggle:focus { border-color: #D23E43; color: #D23E43; }
 
+/* --- Sticky nav bar: only the links stay visible on scroll (Scott, Dec 7, 2026) ---
+   The nav lives in its own bar below the header, so the brand row and
+   contact line scroll away while the links stick to the top. position:
+   sticky keeps the bar in flow, so nothing jumps when it sticks. */
+.nav-bar {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: #FFFFFF;
+  border-bottom: 3px solid #D23E43;
+}
+.nav-bar-inner { max-width: 1080px; margin: 0 auto; padding: 12px 20px 0; }
+
 /* --- Main nav: full tab row on desktop only --- */
-.nav { display: flex; flex-wrap: wrap; gap: 4px 22px; margin: 16px 0 0; padding: 0 0 14px; }
+.nav { display: flex; flex-wrap: wrap; gap: 4px 22px; margin: 0; padding: 0 0 14px; }
 .nav a {
   color: #1A1A1A;
   font-weight: 700;
@@ -309,7 +322,7 @@ html.js [data-reveal].is-visible { opacity: 1; transform: none; }
 .btn:hover, .btn:focus { transform: translateY(-1px); }
 .nav-toggle { transition: border-color 0.2s ease, color 0.2s ease; }
 
-#quote { scroll-margin-top: 16px; }
+#quote { scroll-margin-top: 76px; }
 
 /* --- Quote form --- */
 .quote-form {
