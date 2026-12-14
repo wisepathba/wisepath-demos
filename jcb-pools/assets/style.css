@@ -125,3 +125,50 @@ img { max-width: 100%; height: auto; display: block; }
 .feature-row{grid-template-columns:42% 58%}
 @media(max-width:760px){.feature-row{grid-template-columns:minmax(0,1fr)}}
 img{max-width:100%}
+
+/* five-card balance fix Dec 14 */
+.cards-five{align-items:start}
+@media(min-width:1024px){
+  .cards-five{grid-template-columns:repeat(6,minmax(0,1fr))}
+  .cards-five>.card{grid-column:span 2}
+  .cards-five>.card:nth-child(4){grid-column:2/span 2}
+  .cards-five>.card:nth-child(5){grid-column:4/span 2}
+}
+@media(min-width:641px) and (max-width:1023px){
+  .cards-five{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .cards-five>.card{grid-column:span 2}
+  .cards-five>.card:nth-child(5){grid-column:2/span 2}
+}
+@media(max-width:640px){
+  .cards-five{grid-template-columns:minmax(0,1fr)}
+}
+
+/* split hero fix Dec 14: grid belongs on the inner wrap, not the section */
+.hero-split{display:block}
+.hero-split>.wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:40px;align-items:center;width:100%}
+.hero-split h1{font-size:44px;line-height:1.12;margin:10px 0 14px;text-wrap:balance}
+.hero-split .hero-actions{justify-content:flex-start;margin:22px 0 0}
+.hero-split .hero-photo{padding:0;max-width:none}
+.hero-split .hero-photo figure{margin:0}
+.hero-split .hero-photo img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:18px}
+.hero-split figcaption{font-size:14px;color:#666;padding-top:8px}
+@media(max-width:760px){
+  .hero-split{padding:36px 20px}
+  .hero-split>.wrap{grid-template-columns:minmax(0,1fr);gap:24px}
+  .hero-split h1{font-size:34px}
+  .hero-split .hero-actions{flex-direction:column;align-items:stretch}
+}
+
+/* centered hero sibling fix Dec 14 */
+.hero-centered h1{text-wrap:balance}
+.hero-centered .hero-photo{padding:0}
+@media(max-width:900px){.hero-centered h1{font-size:40px}}
+@media(max-width:640px){.hero-centered h1{font-size:30px}}
+
+/* container audit fixes Dec 14 */
+figure{margin:0}
+.card-photo img{width:100%}
+.cards{align-items:start}
+.split{align-items:start}
+@media(max-width:760px){.split{grid-template-columns:minmax(0,1fr)}}
+@media(min-width:1024px){.section.wrap{padding-left:0;padding-right:0}}
