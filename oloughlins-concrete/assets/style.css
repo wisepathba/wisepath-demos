@@ -95,3 +95,17 @@ section,.hero,.town-hero{animation:none!important;opacity:1!important}
  .town-hero{padding:34px 20px 40px}
  .section{padding:44px 20px}
 }
+
+/* nav visibility fix Dec 14: nav bar had dark bg, inherited dark body ink */
+.nav-bar{color:#f5efe4}
+.nav a{color:#f5efe4}
+.nav-toggle{background:transparent;color:#f5efe4;border:2px solid #f5efe4;border-radius:6px;padding:8px 14px;font:inherit;font-weight:bold;min-height:44px}
+.header-inner,.footer-inner{max-width:1120px;margin:0 auto}
+.hero h1{max-width:20ch}
+@media (max-width:899px){
+ .nav-toggle{min-height:40px;padding:6px 12px}
+ .hero{padding:26px 20px 32px}
+ .hero h1{font-size:34px;margin:8px 0}
+ .lede{margin:10px 0}
+ .hero-actions{margin-top:18px}
+}
