@@ -49,7 +49,8 @@ section.block { padding: 64px 0; }
 .feature-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; align-items: start; }
 .form-panel { background: #FFFFFF; border-radius: 18px; padding: 28px; border: 1px solid #E7DCCB; max-width: 640px; }
 .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
-label, input, textarea, select { width: 100%; padding: 12px; border-radius: 10px; border: 1px solid #CBBFA9; font: inherit; }
+label { display: block; font-weight: 700; margin-bottom: 6px; }
+input, textarea, select { width: 100%; padding: 12px; border-radius: 10px; border: 1px solid #CBBFA9; font: inherit; background: #FFFFFF; }
 .note { font-size: 14px; color: #5C4A42; }
 footer.site-footer { background: #14100E; color: #FAF6EF; padding: 48px 0 96px; }
 .footer-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
