@@ -130,3 +130,13 @@ section,.hero,.town-hero{animation:none!important;opacity:1!important}
 }
 @media (min-width:900px){.contact-panel{align-self:center}}
 .split:has(>.quote-box)>div:first-child{align-self:center}
+/* real photos Dec 14 */
+.hero-photo{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:12px;margin-top:34px}
+.card{padding:0;overflow:hidden}
+.card img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.card-body{padding:22px 26px 26px}
+.town-photo{margin:36px 0 0}
+.town-photo img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:12px}
+.town-photo figcaption{font-size:14px;color:#5c554b;margin-top:10px}
+.hero-grid{display:grid;gap:36px;align-items:center}
+@media (min-width:900px){.hero-grid{grid-template-columns:1fr 1fr}.hero-photo{margin-top:0;aspect-ratio:4/3}}
