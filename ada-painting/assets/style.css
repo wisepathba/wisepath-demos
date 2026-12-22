@@ -330,3 +330,17 @@ section[id] { scroll-margin-top: 84px; }
 .info-contact h2{text-align:left}
 @media(max-width:640px){.info-intro{padding-top:36px}}
 .sample-banner,.info-contact,footer{overflow-wrap:anywhere}
+
+/* Before and after carousel: one balanced pair at a time, like ADA original (Scott Dec 22 2026) */
+.ba-carousel{max-width:880px;margin:0 auto 24px}
+.ba-track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.ba-track::-webkit-scrollbar{display:none}
+.ba-track .ba-card{flex:0 0 100%;scroll-snap-align:start;box-sizing:border-box}
+.ba-track .ba-pair{grid-template-columns:1fr 1fr}
+.ba-track .ba-photo{height:clamp(220px,42vw,430px);object-fit:cover;object-position:center}
+.ba-controls{display:flex;align-items:center;justify-content:center;gap:16px;margin-top:14px}
+.ba-arrow{width:48px;height:48px;border-radius:50%;border:1px solid var(--border);background:#fff;color:var(--navy);font-size:28px;line-height:1;cursor:pointer}
+.ba-dots{display:flex;gap:8px}
+.ba-dot{width:12px;height:12px;border-radius:50%;border:1px solid var(--navy);background:#fff;padding:0;cursor:pointer}
+.ba-dot.is-active{background:var(--orange,#D49A35);border-color:var(--orange,#D49A35)}
+@media (prefers-reduced-motion: reduce){.ba-track{scroll-behavior:auto}}

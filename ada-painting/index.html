@@ -111,7 +111,7 @@
 <section class="section"><div class="section-inner">
   <div class="section-head reveal"><p class="eyebrow" aria-hidden="true"></p><h2>Before and after</h2>
   <p>Real before and after photos from ADA Painting&rsquo;s own site. Same room, same house, before the work and after it.</p></div>
-  <div class="ba-grid">
+  <div class="ba-carousel"><div class="ba-track" id="ba-track" tabindex="0" aria-label="Before and after photos, swipe or use arrows">
     <figure class="ba-card reveal"><div class="ba-pair">
       <figure class="ba-shot"><span class="ba-label">Before</span><img class="ba-photo" src="assets/fireplace-before-ada.jpg" srcset="assets/fireplace-before-ada-400.jpg 400w, assets/fireplace-before-ada.jpg 462w" sizes="(max-width:900px) 50vw, 280px" width="462" height="620" alt="Brick fireplace before painting by ADA Painting LLC" loading=lazy></figure>
       <figure class="ba-shot"><span class="ba-label ba-label-after">After</span><img class="ba-photo" src="assets/fireplace-after-ada.jpg" srcset="assets/fireplace-after-ada-400.jpg 400w, assets/fireplace-after-ada.jpg 465w" sizes="(max-width:900px) 50vw, 280px" width="465" height="618" alt="Brick fireplace painted white by ADA Painting LLC" loading=lazy></figure>
@@ -124,11 +124,11 @@
       <figure class="ba-shot"><span class="ba-label">Before</span><img class="ba-photo" src="assets/exterior-trim-before-ada.jpg" srcset="assets/exterior-trim-before-ada-400.jpg 400w, assets/exterior-trim-before-ada.jpg 466w" sizes="(max-width:900px) 50vw, 280px" width="466" height="618" alt="Home exterior before painting by ADA Painting LLC" loading=lazy></figure>
       <figure class="ba-shot"><span class="ba-label ba-label-after">After</span><img class="ba-photo" src="assets/exterior-trim-after-ada.jpg" srcset="assets/exterior-trim-after-ada-400.jpg 400w, assets/exterior-trim-after-ada.jpg 463w" sizes="(max-width:900px) 50vw, 280px" width="463" height="620" alt="Home exterior after painting by ADA Painting LLC" loading=lazy></figure>
     </div><figcaption><strong>Exterior trim and siding.</strong> The same home before and after.</figcaption></figure>
-    <figure class="ba-card ba-card-wide reveal"><div class="ba-pair">
+    <figure class="ba-card reveal"><div class="ba-pair">
       <figure class="ba-shot"><span class="ba-label">Before</span><img class="ba-photo" src="assets/exterior-house-before-ada.jpg" srcset="assets/exterior-house-before-ada-400.jpg 400w, assets/exterior-house-before-ada.jpg 465w" sizes="(max-width:900px) 50vw, 280px" width="465" height="348" alt="Brick home exterior before painting by ADA Painting LLC" loading=lazy></figure>
       <figure class="ba-shot"><span class="ba-label ba-label-after">After</span><img class="ba-photo" src="assets/exterior-house-after-ada.jpg" srcset="assets/exterior-house-after-ada-400.jpg 400w, assets/exterior-house-after-ada.jpg 465w" sizes="(max-width:900px) 50vw, 280px" width="465" height="345" alt="Brick home exterior after painting by ADA Painting LLC" loading=lazy></figure>
     </div><figcaption><strong>Exterior and garage doors.</strong> The same brick home before and after exterior painting.</figcaption></figure>
-  </div>
+  </div><div class="ba-controls"><button type="button" class="ba-arrow" id="ba-prev" aria-label="Previous before and after pair">&#8249;</button><div class="ba-dots" id="ba-dots"></div><button type="button" class="ba-arrow" id="ba-next" aria-label="Next before and after pair">&#8250;</button></div></div>
   <div class="work-text reveal">
       <h3>See the work before you call</h3>
       <p>A homeowner deciding on a painter wants to see finished rooms, clean edges, and protected floors. Before and after photos put that proof in one place, next to the quote form.</p>
@@ -218,6 +218,16 @@
 <script>
 document.getElementById('nav-toggle').addEventListener('click',function(){var o=document.body.classList.toggle('nav-open');this.setAttribute('aria-expanded',o);});
 document.querySelectorAll('#main-nav a').forEach(function(a){a.addEventListener('click',function(){document.body.classList.remove('nav-open');document.getElementById('nav-toggle').setAttribute('aria-expanded','false');});});
+</script>
+<script>
+(function(){var track=document.getElementById('ba-track');if(!track)return;var slides=track.children,dots=document.getElementById('ba-dots');
+for(var i=0;i<slides.length;i++){(function(n){var d=document.createElement('button');d.type='button';d.className='ba-dot';d.setAttribute('aria-label','Show before and after pair '+(n+1));d.addEventListener('click',function(){go(n)});dots.appendChild(d)})(i)}
+function idx(){return Math.round(track.scrollLeft/track.clientWidth)}
+function go(n){n=Math.max(0,Math.min(slides.length-1,n));track.scrollTo({left:n*track.clientWidth,behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});paint(n)}
+function paint(n){for(var i=0;i<dots.children.length;i++)dots.children[i].classList.toggle('is-active',i===n)}
+document.getElementById('ba-prev').addEventListener('click',function(){go(idx()-1)});
+document.getElementById('ba-next').addEventListener('click',function(){go(idx()+1)});
+track.addEventListener('scroll',function(){paint(idx())},{passive:true});paint(0);})();
 </script>
 </body>
 </html>
