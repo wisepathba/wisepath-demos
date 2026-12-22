@@ -283,3 +283,8 @@ main .info-note a{color:#25374B!important}
 footer p,footer li,footer span,footer small{color:inherit}
 [style*="background:#25374B"] > p,[style*="background:#25374B"] p,[style*="background:#25374B"] li{color:#FAF8F5!important}
 main .info-intro p.info-note{background:#FAF8F5!important;color:#25374B!important}
+
+/* Brand match Dec 22: logo MICHIGAN is serif caps on black. Headings Playfair Display (OFL), body Source Sans 3 (OFL). Header black to match real logo file ground. */
+body{font-family:'Source Sans 3',Arial,Helvetica,sans-serif}
+h1,h2,h3{font-family:'Playfair Display',Georgia,serif;font-weight:700}
+.site-header{background:#000}

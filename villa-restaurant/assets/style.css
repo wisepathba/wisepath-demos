@@ -174,3 +174,9 @@ main .info-note a{color:#25374B!important}
 footer p,footer li,footer span,footer small{color:inherit}
 [style*="background:#25374B"] > p,[style*="background:#25374B"] p,[style*="background:#25374B"] li{color:#FAF8F5!important}
 main .info-intro p.info-note{background:#FAF8F5!important;color:#25374B!important}
+
+/* Brand match Dec 22: real circular logo, brush script Villa, green #2b9440 / red #cc2435 sampled. Headings Playfair Display, body Source Sans 3, name Yellowtail brush script, all OFL. Nav accent their red, not WisePath gold. */
+body{font-family:'Source Sans 3',Arial,Helvetica,sans-serif}
+h1,h2,h3{font-family:'Playfair Display',Georgia,serif}
+.site-logo .name{font-family:'Yellowtail',Georgia,serif;font-size:2rem;line-height:1.1}
+.nav-bar a[aria-current="page"]{text-decoration-color:#cc2435}

@@ -354,3 +354,7 @@ main .info-note a{color:#25374B!important}
 footer p,footer li,footer span,footer small{color:inherit}
 [style*="background:#25374B"] > p,[style*="background:#25374B"] p,[style*="background:#25374B"] li{color:#FAF8F5!important}
 main .info-intro p.info-note{background:#FAF8F5!important;color:#25374B!important}
+
+/* Brand match Dec 22: ADA logo heavy grotesque, Archivo (OFL) close licensed match. Colors already sampled from real logo. */
+body,h1,h2,h3,.wordmark{font-family:'Archivo',Arial,Helvetica,sans-serif}
+h1,h2{font-weight:800;letter-spacing:-.01em}

@@ -176,3 +176,9 @@ main .info-note a{color:#25374B!important}
 footer p,footer li,footer span,footer small{color:inherit}
 [style*="background:#25374B"] > p,[style*="background:#25374B"] p,[style*="background:#25374B"] li{color:#FAF8F5!important}
 main .info-intro p.info-note{background:#FAF8F5!important;color:#25374B!important}
+
+/* Brand match Dec 22: observed white script mark, no logo file. Wordmark Pinyon Script, headings Cormorant Garamond, body Source Sans 3, all OFL. Burgundy #6e1423 and brass #b08a3c already in use. */
+body{font-family:'Source Sans 3',Arial,Helvetica,sans-serif}
+h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600}
+.wordmark{font-family:'Pinyon Script',Georgia,serif;font-size:42px;color:#6e1423}
+.wordmark small{font-family:'Source Sans 3',Arial,sans-serif}
