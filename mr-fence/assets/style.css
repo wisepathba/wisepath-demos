@@ -174,3 +174,14 @@ h1,h2,h3{text-transform:uppercase;line-height:1.15}
 .msg .from{font-size:.8125rem;font-weight:800;letter-spacing:2px;text-transform:uppercase;color:var(--wood-dark);margin:0}
 @media (max-width:1024px){.gallery{grid-template-columns:repeat(2,1fr)}.steps-5{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:640px){.gallery{grid-template-columns:1fr}.steps-5{grid-template-columns:1fr}.map-frame{height:300px}}
+
+/* What-else pages: information only, no hero, no form (Scott, 2026-12-22) */
+.info-intro{padding-top:48px;padding-bottom:8px}
+.info-intro h1{font-size:clamp(2rem,4.5vw,3rem);margin:0 0 14px}
+.info-intro .lede{margin-left:0;margin-right:0}
+.info-intro .eyebrow{width:auto;height:auto;background:transparent;text-align:left;font-size:.8125rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;margin:0 0 10px}
+.info-note{font-weight:700}
+.info-contact{padding-top:8px}
+.info-contact h2{text-align:left}
+@media(max-width:640px){.info-intro{padding-top:36px}}
+.sample-banner,.info-contact,footer{overflow-wrap:anywhere}
