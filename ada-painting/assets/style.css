@@ -97,7 +97,7 @@ section[id] { scroll-margin-top: 84px; }
 .service-row { display: grid; grid-template-columns: 1fr 1fr; background: #FFFFFF;
   border: 1px solid var(--border); overflow: hidden; }
 .service-media { min-height: 300px; }
-.service-photo { width: 100%; height: 100%; min-height: 300px; max-height: 380px;
+.service-photo { width: 100%; height: 380px; min-height: 300px;
   object-fit: cover; max-width: none; }
 .service-text { padding: 36px 40px; align-self: center; }
 .service-text p:last-child { margin-bottom: 0; }
@@ -270,4 +270,52 @@ section[id] { scroll-margin-top: 84px; }
   .header-hours { font-size: 0.9rem; }
   .btn-navy { padding: 10px 14px; }
   h2 { font-size: 1.6rem; }
+}
+
+/* before and after: real pairs from ADA Painting own site, labeled */
+.ba-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-bottom: 24px; }
+.ba-card { background: #FFFFFF; border: 1px solid var(--border); padding: 16px; margin: 0; }
+.ba-card-wide { grid-column: span 2; }
+.ba-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.ba-shot { position: relative; margin: 0; }
+.ba-photo { width: 100%; height: 340px; object-fit: cover; max-width: none; }
+.ba-card-wide .ba-photo { height: 300px; }
+.ba-label { position: absolute; top: 10px; left: 10px; background: var(--navy); color: #FFFFFF;
+  font-size: 0.8rem; font-weight: 800; letter-spacing: 0.05em; text-transform: uppercase;
+  padding: 5px 10px; }
+.ba-label-after { background: var(--orange); }
+.ba-card figcaption { font-size: 0.92rem; color: var(--muted); padding-top: 12px; }
+.ba-card figcaption strong { color: var(--navy); }
+.page-photo { max-width: 880px; margin: 34px auto 0; }
+.page-photo img { width: 100%; height: 420px; object-fit: cover; max-width: none; }
+.page-photo figcaption { font-size: 0.85rem; color: var(--muted); margin-top: 10px; text-align: left; }
+.hero-figure-narrow { max-width: 880px; margin-left: auto; margin-right: auto; }
+@media (max-width: 900px) {
+  .ba-grid { grid-template-columns: 1fr; }
+  .ba-card-wide { grid-column: span 1; }
+  .ba-photo, .ba-card-wide .ba-photo { height: 240px; }
+  .page-photo img { height: 300px; }
+}
+@media (max-width: 480px) {
+  .ba-pair { grid-template-columns: 1fr; }
+  .ba-photo, .ba-card-wide .ba-photo { height: 280px; }
+}
+
+/* service area map, reviews, residential/commercial lists: carried over from ADA current site, improved */
+.map-layout { display: grid; grid-template-columns: 0.85fr 1.15fr; gap: 40px; align-items: center; }
+.map-frame { border: 1px solid var(--border); background: var(--pale); }
+.map-frame iframe { display: block; width: 100%; height: 380px; border: 0; }
+.area-chips { list-style: none; padding: 0; margin: 0 0 1.2em; display: flex; flex-wrap: wrap; gap: 10px; }
+.area-chips li { background: #FFFFFF; border: 1px solid var(--border); padding: 8px 14px; font-weight: 700; color: var(--navy); }
+.review-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.review-card { background: #FFFFFF; border: 1px solid var(--border); padding: 28px; margin: 0; }
+.review-stars { color: var(--orange-bright); letter-spacing: 0.2em; margin-bottom: 12px; }
+.review-card blockquote { margin: 0 0 16px; color: var(--ink); }
+.review-card figcaption { font-weight: 800; color: var(--navy); }
+.svc-lists { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-top: 24px; }
+.svc-list { background: var(--pale); border: 1px solid var(--border); padding: 28px 32px; }
+.svc-list ul { margin: 0; padding-left: 1.2em; }
+@media (max-width: 900px) {
+  .map-layout, .review-grid, .svc-lists { grid-template-columns: 1fr; }
+  .map-frame iframe { height: 320px; }
 }
