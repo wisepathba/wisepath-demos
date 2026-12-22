@@ -185,3 +185,13 @@ h1,h2,h3{text-transform:uppercase;line-height:1.15}
 .info-contact h2{text-align:left}
 @media(max-width:640px){.info-intro{padding-top:36px}}
 .sample-banner,.info-contact,footer{overflow-wrap:anywhere}
+/* Prospect-only notes and dark sections: readable cream on navy (Scott, Dec 22, 2026) */
+.why-band[style*="background:#25374B"],.why-band[style*="background: #25374B"],main .info-intro{background:#25374B!important;color:#FAF8F5!important}
+.why-band[style*="background:#25374B"] p,.why-band[style*="background:#25374B"] li,.why-band[style*="background:#25374B"] span,.why-band[style*="background: #25374B"] p,.why-band[style*="background: #25374B"] li,main .info-intro p,main .info-intro li,main .info-intro .lede{color:#FAF8F5!important}
+.why-band[style*="background:#25374B"] h1,.why-band[style*="background:#25374B"] h2,.why-band[style*="background:#25374B"] h3,main .info-intro h1,main .info-intro h2,main .info-intro h3{color:#FAF8F5!important}
+.why-band[style*="background:#25374B"] a,main .info-intro a{color:#F2C66D!important;text-decoration:underline}
+main .info-note{background:#FAF8F5!important;color:#25374B!important}
+main .info-note a{color:#25374B!important}
+footer p,footer li,footer span,footer small{color:inherit}
+[style*="background:#25374B"] > p,[style*="background:#25374B"] p,[style*="background:#25374B"] li{color:#FAF8F5!important}
+main .info-intro p.info-note{background:#FAF8F5!important;color:#25374B!important}
