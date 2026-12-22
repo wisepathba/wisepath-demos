@@ -205,7 +205,7 @@
   </div>
 </div></section>
 </main>
-<section class="social-section" aria-label="ADA Painting LLC on social media"><style>.social-section{padding:56px 20px}.social-inner{max-width:880px;margin:0 auto}.social-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-top:20px}.social-card{display:block;background:#fff;border:1px solid #d8dee6;border-radius:12px;overflow:hidden;text-decoration:none;color:inherit}.social-card img{width:100%;height:160px;object-fit:cover;display:block}.social-card span{display:block;padding:14px 16px}.social-card strong{display:block;font-size:1.05rem}.social-card small{display:block;margin-top:4px;opacity:.75}</style><div class="social-inner"><h2>See recent painting work on social media</h2><p>Follow ADA Painting LLC for the newest photos and updates, then come back here to call or send a request.</p><div class="social-grid"><a class="social-card" href="https://www.facebook.com/people/ADA-Painting-LLC/61567461586832/" target="_blank" rel="noopener"><img src="assets/fireplace-after-ada.jpg" alt="ADA Painting LLC on Facebook" loading="lazy"><span><strong>Facebook</strong><small>Job photos and updates from ADA Painting LLC.</small></span></a></div></div></section>
+<section class="social-section" aria-label="ADA Painting LLC on social media"><style>.social-section{padding:56px 20px}.social-inner{max-width:880px;margin:0 auto}.social-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-top:20px}.social-card{position:relative;display:block;background:#fff;border:1px solid #d8dee6;border-radius:12px;overflow:hidden;text-decoration:none;color:inherit}.social-card img{width:100%;height:160px;object-fit:cover;object-position:center;display:block}.social-icon{position:absolute;top:12px;left:12px;width:52px;height:52px;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 2px 10px rgba(0,0,0,.35);z-index:2}.social-icon svg{width:32px;height:32px}.social-footer-icon{display:inline-flex;width:24px;height:24px;border-radius:50%;vertical-align:-6px;align-items:center;justify-content:center;margin-right:6px}.social-footer-icon svg{width:16px;height:16px}.social-card span{display:block;padding:14px 16px}.social-card strong{display:block;font-size:1.05rem}.social-card small{display:block;margin-top:4px;opacity:.75}</style><div class="social-inner"><h2>See recent painting work on social media</h2><p>Follow ADA Painting LLC for the newest photos and updates, then come back here to call or send a request.</p><div class="social-grid"><a class="social-card" href="https://www.facebook.com/people/ADA-Painting-LLC/61567461586832/" target="_blank" rel="noopener"><span class="social-icon" style="background:#1877F2" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M14 8h3V4h-3c-2.2 0-4 1.8-4 4v2H7v4h3v7h4v-7h3l1-4h-4V8z"/></svg></span><img src="assets/fireplace-after-ada.jpg" alt="ADA Painting LLC on Facebook" loading="lazy"><span><strong>Facebook</strong><small>Job photos and updates from ADA Painting LLC.</small></span></a></div></div></section>
 <footer class="site-footer"><div class="footer-inner">
   <div class="footer-brand">
     <p class="footer-name">ADA Painting LLC</p>
@@ -217,20 +217,31 @@
     <img class="owl" src="assets/wisepath-head-dark.svg" alt="" width="52" height="38">
     <p>Sample website built by<br><a href="https://wisepathmarketing.com">WisePath Business Automation</a><br><a href="https://wisepathmarketing.com">wisepathmarketing.com</a> This website is proof in one area, Improve Your Website. Let&rsquo;s Find It in an Opportunity Discussion: what&rsquo;s something in your business you wish you could make disappear? <a href="https://wisepathmarketing.com/lets-talk">wisepathmarketing.com/lets-talk</a></p>
   </div>
-</div><p class="social-footer-links" style="text-align:center;padding:0 20px 18px">Follow ADA Painting LLC: <a href="https://www.facebook.com/people/ADA-Painting-LLC/61567461586832/" target="_blank" rel="noopener">Facebook</a></p></footer>
+</div><p class="social-footer-links" style="text-align:center;padding:0 20px 18px">Follow ADA Painting LLC: <a href="https://www.facebook.com/people/ADA-Painting-LLC/61567461586832/" target="_blank" rel="noopener"><span class="social-footer-icon" style="background:#1877F2" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M14 8h3V4h-3c-2.2 0-4 1.8-4 4v2H7v4h3v7h4v-7h3l1-4h-4V8z"/></svg></span>Facebook</a></p></footer>
 <script>
 document.getElementById('nav-toggle').addEventListener('click',function(){var o=document.body.classList.toggle('nav-open');this.setAttribute('aria-expanded',o);});
 document.querySelectorAll('#main-nav a').forEach(function(a){a.addEventListener('click',function(){document.body.classList.remove('nav-open');document.getElementById('nav-toggle').setAttribute('aria-expanded','false');});});
 </script>
 <script>
-(function(){var track=document.getElementById('ba-track');if(!track)return;var slides=track.children,dots=document.getElementById('ba-dots');
-for(var i=0;i<slides.length;i++){(function(n){var d=document.createElement('button');d.type='button';d.className='ba-dot';d.setAttribute('aria-label','Show before and after pair '+(n+1));d.addEventListener('click',function(){go(n)});dots.appendChild(d)})(i)}
-function idx(){return Math.round(track.scrollLeft/track.clientWidth)}
-function go(n){n=Math.max(0,Math.min(slides.length-1,n));track.scrollTo({left:n*track.clientWidth,behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});paint(n)}
-function paint(n){for(var i=0;i<dots.children.length;i++)dots.children[i].classList.toggle('is-active',i===n)}
-document.getElementById('ba-prev').addEventListener('click',function(){go(idx()-1)});
-document.getElementById('ba-next').addEventListener('click',function(){go(idx()+1)});
-track.addEventListener('scroll',function(){paint(idx())},{passive:true});paint(0);})();
+(function(){var track=document.getElementById('ba-track');if(!track)return;var real=[].slice.call(track.children),dots=document.getElementById('ba-dots'),count=real.length,reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+var firstClone=real[0].cloneNode(true),lastClone=real[count-1].cloneNode(true);firstClone.setAttribute('aria-hidden','true');lastClone.setAttribute('aria-hidden','true');track.insertBefore(lastClone,track.firstChild);track.appendChild(firstClone);
+var pos=1,timer=null,paused=false;
+function width(){return track.clientWidth}
+function jump(){track.scrollTo({left:pos*width(),behavior:'auto'})}
+function paint(){var n=(pos-1+count)%count;for(var i=0;i<dots.children.length;i++){dots.children[i].classList.toggle('is-active',i===n);dots.children[i].setAttribute('aria-current',i===n?'true':'false')}}
+function go(n){pos=n+1;track.scrollTo({left:pos*width(),behavior:reduced?'auto':'smooth'});paint();restart()}
+function step(d){pos+=d;track.scrollTo({left:pos*width(),behavior:reduced?'auto':'smooth'});paint();restart()}
+for(var i=0;i<count;i++){(function(n){var d=document.createElement('button');d.type='button';d.className='ba-dot';d.setAttribute('aria-label','Show before and after pair '+(n+1));d.addEventListener('click',function(){go(n)});dots.appendChild(d)})(i)}
+document.getElementById('ba-prev').addEventListener('click',function(){step(-1)});
+document.getElementById('ba-next').addEventListener('click',function(){step(1)});
+var settle;track.addEventListener('scroll',function(){clearTimeout(settle);settle=setTimeout(function(){pos=Math.round(track.scrollLeft/width());if(pos===0){pos=count;jump()}else if(pos===count+1){pos=1;jump()}paint()},80)},{passive:true});
+function restart(){clearInterval(timer);if(reduced||paused)return;timer=setInterval(function(){step(1)},4000)}
+var box=track.closest('.ba-carousel');
+['mouseenter','focusin','touchstart'].forEach(function(e){box.addEventListener(e,function(){paused=true;clearInterval(timer)},{passive:true})});
+['mouseleave','focusout','touchend'].forEach(function(e){box.addEventListener(e,function(){paused=false;restart()},{passive:true})});
+document.addEventListener('visibilitychange',function(){paused=document.hidden;restart()});
+window.addEventListener('resize',jump);
+requestAnimationFrame(function(){jump();paint();restart()});})();
 </script>
 </body>
 </html>
