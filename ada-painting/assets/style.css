@@ -37,7 +37,7 @@ section[id] { scroll-margin-top: 84px; }
   align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 14px 20px; }
 .brand-row { display: flex; align-items: center; gap: 16px; text-decoration: none; min-width: 0; }
 .logo-box { background: #FFFFFF; border: 1px solid var(--border); padding: 6px 10px; flex: none; }
-.brand-logo { width: 118px; height: auto; }
+.brand-logo { width: 150px; height: auto; }
 .brand-text { display: flex; flex-direction: column; }
 .business-name { font-size: 1.5rem; font-weight: 800; color: var(--navy); line-height: 1.1; }
 .tagline { font-size: 0.9rem; color: var(--muted); }
@@ -246,7 +246,7 @@ section[id] { scroll-margin-top: 84px; }
   .about-photo { height: 420px; }
   .work-photo { height: 380px; }
   .header-inner { padding: 12px 20px; }
-  .brand-logo { width: 84px; }
+  .brand-logo { width: 118px; }
   .business-name { font-size: 1.25rem; }
   .tagline { font-size: 0.85rem; }
   .header-contact { width: 100%; flex-direction: column; align-items: stretch; gap: 8px; }
@@ -265,7 +265,7 @@ section[id] { scroll-margin-top: 84px; }
 @media (max-width: 380px) {
   .hero-text h1 { font-size: 1.9rem; }
   .hero-photo { height: 290px; }
-  .brand-logo { width: 76px; }
+  .brand-logo { width: 108px; }
   .business-name { font-size: 1.1rem; }
   .header-hours { font-size: 0.9rem; }
   .btn-navy { padding: 10px 14px; }

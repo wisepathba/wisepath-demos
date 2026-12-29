@@ -84,8 +84,8 @@ main {
   gap: 1rem;
 }
 .site-header .brand-logo {
-  width: 48px;
-  height: 48px;
+  width: 72px;
+  height: 72px;
   object-fit: contain;
 }
 .site-header .business-name a {

@@ -15,7 +15,7 @@ img { max-width: 100%; height: auto; display: block; }
 
 .site-header { background: #fff; view-transition-name: site-header; }
 .header-inner { max-width: 1180px; margin: auto; display: flex; justify-content: space-between; align-items: center; padding: 14px 20px; gap: 16px; }
-.site-logo { height: 72px; width: auto; view-transition-name: site-logo; }
+.site-logo { height: 84px; width: auto; view-transition-name: site-logo; }
 .header-contact { text-align: right; }
 .header-contact span { display: block; }
 .header-contact .phone { font-weight: 700; font-size: 20px; color: var(--deep); }
@@ -99,7 +99,7 @@ img { max-width: 100%; height: auto; display: block; }
   .nav-links.open { display: block; }
   .nav-links a { border-top: 1px solid rgba(255,255,255,0.1); }
   .menu-button { display: block; }
-  .site-logo { height: 56px; }
+  .site-logo { height: 72px; }
   .header-contact .phone { font-size: 17px; }
 }
 

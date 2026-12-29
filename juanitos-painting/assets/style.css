@@ -96,10 +96,10 @@ section[id]{scroll-margin-top:90px}
 
 /* Real logo and photos, Dec 14 2026. Logo colors: black lettering on white, paint splash blue green red yellow; accent is splash red #B03A2E, ink #1C1C1E. */
 .brand-row{display:flex;align-items:center;gap:16px}
-.brand-logo{width:150px;height:auto;flex:none}
+.brand-row>a{flex:none}.brand-logo{width:170px;height:auto;flex:none}
 .hero-panel{padding:0;overflow:hidden}
 .hero-photo{width:100%;height:460px;object-fit:cover}
 .hero-panel .proof-card{margin:0;padding:18px 24px;border-top:3px solid #B03A2E}
 .card-photo{width:100%;height:220px;object-fit:cover}
 .town-card{overflow:hidden}
-@media (max-width:900px){.brand-logo{width:104px}.hero-photo{height:340px}.card-photo{height:200px}}
+@media (max-width:900px){.brand-logo{width:128px}.hero-photo{height:340px}.card-photo{height:200px}}

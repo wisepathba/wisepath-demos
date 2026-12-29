@@ -26,7 +26,7 @@ figure { margin: 0; }
 .site-header { background: #FFFFFF; }
 .header-inner { max-width: 1120px; margin: auto; padding: 16px 24px; display: flex; justify-content: space-between; align-items: center; gap: 20px; }
 .brand { display: block; min-width: 0; }
-.brand-logo { height: 56px; width: auto; max-width: 100%; }
+.brand-logo { height: 64px; width: auto; max-width: 100%; background:#fff;padding:6px 10px;border-radius:4px; }
 .btn-header { flex: none; }
 
 /* Sticky page-links bar, hamburger below 900px */
@@ -196,13 +196,13 @@ figure { margin: 0; }
   .step-grid { grid-template-columns: 1fr 1fr; }
   .feature-grid { grid-template-columns: 1fr; }
   .honesty-panel { flex-direction: column; align-items: flex-start; padding: 32px 28px; }
-  .brand-logo { height: 44px; }
+  .brand-logo { height: 50px; }
 }
 
 @media (max-width: 560px) {
   .section { padding: 48px 0; }
-  .header-inner { padding: 12px 16px; gap: 12px; }
-  .brand-logo { height: 38px; }
+  .header-inner { padding: 12px 16px; gap: 12px; flex-wrap: wrap; }
+  .brand-logo { height: 54px; }
   .btn-header { min-height: 44px; padding: 10px 16px; font-size: 0.8125rem; }
   .nav-bar-inner, .container { padding-left: 16px; padding-right: 16px; }
   .hero-inner { padding: 32px 16px 44px; }

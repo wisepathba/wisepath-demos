@@ -16,7 +16,7 @@ img{max-width:100%;height:auto;display:block}
 .sample-banner a{color:inherit;font-weight:700}
 .site-header{background:#0E3B26;color:#FAF6EF}
 .header-inner{max-width:1180px;margin:0 auto;padding:16px 20px;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}
-.site-logo{height:64px;width:auto}
+.site-logo{height:76px;width:auto}
 .header-contact{margin:0;text-align:right;font-size:16px}
 .header-contact a{color:#FAF6EF;font-weight:700;text-decoration:none}
 .header-contact .addr{display:block;font-size:14px;opacity:.88}
@@ -86,7 +86,7 @@ img{max-width:100%;height:auto;display:block}
  .hero{padding:36px 0 44px}
  .footer-inner{grid-template-columns:1fr}
  .header-contact{text-align:left}
- .site-logo{height:48px}
+ .site-logo{height:62px}
 }
 @media(max-width:700px){
  .section{padding:48px 0}

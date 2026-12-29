@@ -13,7 +13,7 @@ section[id]{scroll-margin-top:130px}
 .site-header{background:#0B3D2C;color:#FAF5EC}
 .header-inner{max-width:1120px;margin:auto;padding:14px 20px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
 .site-logo{display:flex;align-items:center;gap:14px;text-decoration:none}
-.site-logo img{width:72px;height:72px;object-fit:contain;background:#FFFDF8;border-radius:14px;padding:3px}
+.site-logo img{width:92px;height:92px;object-fit:contain;background:#FFFDF8;border-radius:14px;padding:3px}
 .site-logo .name{font-family:Georgia,serif;font-size:1.625rem}
 .site-logo .sub{font-size:.8125rem;letter-spacing:.14em;text-transform:uppercase;color:#E8D9B8}
 .header-contact{text-align:right}
