@@ -86,3 +86,6 @@ footer a{color:#E9C46A}footer .fmark{font-size:34px;letter-spacing:.18em;font-we
 @media(max-width:520px){.proof{grid-template-columns:1fr}.proof div+div{border-left:0;border-top:1px solid #D9C7A5}.gallery{grid-template-columns:1fr}.form-grid{grid-template-columns:1fr}.areas{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 @view-transition{navigation:auto}
+
+.restaurant-map-figure{margin:26px 0 0}.restaurant-map{position:relative;border:1px solid #c9d5c9;border-radius:8px;overflow:hidden;background:#eef5fc}#restaurant-map{height:420px;width:100%;z-index:0}.map-fallback{position:absolute;inset:auto 12px 12px;margin:0;background:#fff;border:1px solid #c9d5c9;padding:12px;font-weight:700}.map-legend{margin-top:10px;font-weight:700}.restaurant-pin{background:none;border:0}.restaurant-pin span{display:block;width:22px;height:22px;margin:0 auto;background:#b3261e;border:3px solid #fff;border-radius:50% 50% 50% 0;transform:rotate(-45deg);box-shadow:0 2px 8px rgba(0,0,0,.45)}
+@media(max-width:700px){#restaurant-map{height:340px}}
