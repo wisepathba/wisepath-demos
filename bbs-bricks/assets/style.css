@@ -79,4 +79,6 @@ footer .brand img{width:200px;background:#fff;padding:8px}
  .section{padding:46px 0}.hero-photo{height:340px}
 }
 @media(max-width:480px){.proof,.steps{grid-template-columns:1fr}.gallery{grid-template-columns:1fr}.btn-header{padding:10px 12px;font-size:.92rem}.brand img{width:140px}}
+.service-map{margin-top:26px;border:1px solid #d8c9b4;background:#efe9dd;overflow:hidden}.service-map iframe{display:block;width:100%;height:520px;border:0}.map-note{max-width:900px;margin:16px 0 0;color:#4c463e}.map-note a{font-weight:700}
+@media(max-width:700px){.service-map iframe{height:430px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
