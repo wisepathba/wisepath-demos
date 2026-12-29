@@ -81,3 +81,16 @@ footer .brand{width:280px;height:117px}footer .brand img{width:463px;margin:-17p
 @media(max-width:480px){.proof,.steps{grid-template-columns:1fr}.gallery{grid-template-columns:1fr}.header-inner{gap:12px;padding:12px 16px}.btn-header{padding:10px 10px;font-size:.88rem}.header-inner .brand{width:196px;height:82px}.brand img{width:324px;margin:-12px 0 0 -74px}}
 .service-area-layout{display:grid;grid-template-columns:minmax(0,720px) minmax(240px,1fr);gap:30px;align-items:start;margin-top:26px}.service-map{width:100%;max-width:720px;aspect-ratio:1/1;margin:0 auto;border:1px solid #d8c9b4;border-radius:18px;background:#efe9dd;overflow:hidden}.service-map{position:relative;isolation:isolate}.service-map #service-area-map{width:100%;height:100%;background:#e8f0e4}.service-map .leaflet-container{font:inherit}.map-fallback{position:absolute;inset:auto 16px 16px;z-index:600;margin:0;padding:14px 16px;border-radius:12px;background:rgba(255,255,255,.94);color:#33302a;box-shadow:0 4px 18px rgba(0,0,0,.18)}.service-map-figure{margin:0;min-width:0}.map-legend{display:flex;align-items:center;gap:8px;margin:10px 2px 0;color:#33302a;font-size:.95rem;font-weight:700;line-height:1.35}.map-legend span{flex:0 0 auto;width:18px;height:18px;border:2px solid #2e7d32;border-radius:50%;background:rgba(67,160,71,.35)}.map-note{margin:0;color:#4c463e}.map-note a{font-weight:700}.service-area-copy{background:#fff;border:1px solid #e3dccf;border-radius:18px;padding:24px}.service-area-copy h3{margin-top:0}@media(max-width:900px){.service-area-layout{grid-template-columns:minmax(0,720px);justify-content:center}.service-area-copy{width:100%;max-width:720px;margin:0 auto;box-sizing:border-box}}@media(max-width:700px){.service-map{aspect-ratio:1/1;border-radius:16px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Mobile header: centered logo, Menu + Call row (Scott, Dec 29, 2026) */
+.btn-nav-call{display:none}
+@media(max-width:900px){
+ .site-header{display:contents}
+ .header-inner{justify-content:center;padding:14px 16px 10px}
+ .header-inner .btn-header{display:none}
+ .nav-bar{position:sticky;top:0;z-index:20}
+ .nav-inner{justify-content:space-between;gap:12px;padding:6px 16px}
+ #nav-toggle{padding:10px 4px}
+ .btn-nav-call{display:inline-block;margin-left:auto;padding:10px 14px;font-size:.92rem;white-space:nowrap}
+ nav.main{order:3}
+}
