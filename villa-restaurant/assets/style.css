@@ -180,3 +180,15 @@ body{font-family:'Source Sans 3',Arial,Helvetica,sans-serif}
 h1,h2,h3{font-family:'Playfair Display',Georgia,serif}
 .site-logo .name{font-family:'Yellowtail',Georgia,serif;font-size:2rem;line-height:1.1}
 .nav-bar a[aria-current="page"]{text-decoration-color:#cc2435}
+
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.gallery figure{margin:0;background:#FFFDF8;border:1px solid #E5D9C3;border-radius:8px;overflow:hidden}
+.gallery img{width:100%;max-width:none;height:230px;object-fit:cover;object-position:center;display:block}
+.gallery figcaption{padding:10px 12px;font-size:14px;text-align:center}
+.review-card .stars{color:#B8860B;letter-spacing:2px;margin:0 0 8px}
+.review-by{font-weight:700;margin-top:10px}
+.restaurant-map-figure{margin:26px 0 0}.restaurant-map{position:relative;border:1px solid #E5D9C3;border-radius:8px;overflow:hidden;background:#eef5fc}#restaurant-map{height:420px;width:100%;z-index:0}.map-fallback{position:absolute;inset:auto 12px 12px;margin:0;background:#fff;border:1px solid #E5D9C3;padding:12px;font-weight:700}.map-legend{margin-top:10px;font-weight:700}.restaurant-pin{background:none;border:0}.restaurant-pin span{display:block;width:22px;height:22px;margin:0 auto;background:#b3261e;border:3px solid #fff;border-radius:50% 50% 50% 0;transform:rotate(-45deg);box-shadow:0 2px 8px rgba(0,0,0,.45)}
+.price{font-weight:700}
+@media(max-width:900px){.gallery{grid-template-columns:1fr 1fr}}
+@media(max-width:700px){#restaurant-map{height:340px}}
+@media(max-width:520px){.gallery{grid-template-columns:1fr}}
