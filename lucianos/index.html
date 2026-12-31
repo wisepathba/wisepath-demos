@@ -6,7 +6,7 @@
 <meta name="text-scale" content="scale">
 <title>Luciano's Italian Restaurant | Clinton Township, MI</title>
 <meta name="description" content="Luciano's Italian Restaurant in Clinton Township, MI since 1987. Northern and Southern Italian home cooking, Village Room banquets, reservations by phone at (586) 263-6540.">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Pinyon+Script&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="assets/style.css?v=brand1"><link rel="icon" type="image/svg+xml" href="assets/favicon.svg"><meta name="theme-color" content="#6E1423">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Pinyon+Script&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="assets/style.css?v=brand2"><link rel="stylesheet" href="assets/leaflet.css?v=1.9.4"><link rel="icon" type="image/svg+xml" href="assets/favicon.svg"><meta name="theme-color" content="#6E1423">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Restaurant","name":"Luciano's Italian Restaurant","servesCuisine":"Italian","telephone":"+1-586-263-6540","address":{"@type":"PostalAddress","streetAddress":"39091 Garfield Road","addressLocality":"Clinton Township","addressRegion":"MI","postalCode":"48038"},"foundingDate":"1987","aggregateRating":{"@type":"AggregateRating","ratingValue":"4.6","reviewCount":"811"}}
 </script>
@@ -47,8 +47,8 @@
 <section class="section" id="awards" style="padding-top:44px;padding-bottom:44px"><div class="wrap">
   <div class="section-head" style="text-align:center;margin-left:auto;margin-right:auto">
     <p class="eyebrow">Macomb County&rsquo;s favorite Italian restaurant</p>
-    <h2>Awards guests can check</h2>
-    <p><span class="star" style="color:#B08A3C">&#9733;</span> <strong>4.6 rating from 811 reviews</strong> on the December 2026 research pull. The awards below are the ones Luciano&rsquo;s shows on its own homepage.</p>
+    <h2>Award-winning Italian dining</h2>
+    <p><span class="star" style="color:#B08A3C">&#9733;</span> <strong>4.6 rating from 811 reviews</strong> on Google, checked December 2026.</p>
   </div>
   <div class="awards-grid">
     <article class="award-card"><img src="assets/macomb-daily-badge.png" width="227" height="222" alt="Macomb Daily Best of the Best Readers Choice Award badge"><h3>Macomb Daily Best of the Best</h3><p>Best Italian Restaurant 2023 and 2025<br>Best Romantic Restaurant 2025</p></article>
@@ -178,8 +178,7 @@
   </div>
 </div>
 <div class="wrap" style="margin-top:34px">
-  <div class="map-frame"><iframe title="Map to Luciano&rsquo;s Italian Restaurant, 39091 Garfield Road, Clinton Township, MI 48038" src="https://www.google.com/maps?q=39091%20Garfield%20Road%2C%20Clinton%20Township%2C%20MI%2048038&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
-  <p style="margin-top:14px">39091 Garfield Road, Clinton Township, MI 48038, at 17 Mile and Garfield. <a href="https://www.google.com/maps?q=39091%20Garfield%20Road%2C%20Clinton%20Township%2C%20MI%2048038">Get directions</a> or call <a href="tel:+15862636540">(586) 263-6540</a>.</p>
+  <figure class="restaurant-map-figure"><div class="restaurant-map"><div id="restaurant-map" role="img" aria-label="Interactive map showing Luciano's Italian Restaurant at 39091 Garfield Road, Clinton Township, MI 48038"></div><p class="map-fallback" id="restaurant-map-fallback">Map could not load. Luciano&rsquo;s Italian Restaurant, 39091 Garfield Road, Clinton Township, MI 48038, at 17 Mile and Garfield.</p></div><figcaption class="map-legend">Pin = Luciano&rsquo;s Italian Restaurant, at 17 Mile and Garfield. <a href="https://www.google.com/maps/search/?api=1&amp;query=Luciano%27s+Italian+Restaurant+39091+Garfield+Road+Clinton+Township+MI+48038" target="_blank" rel="noopener">Open in Google Maps for directions</a> or call <a href="tel:+15862636540">(586) 263-6540</a>.</figcaption></figure>
 </div></section>
 
 </main>
@@ -225,5 +224,5 @@
 var t=document.getElementById('nav-toggle'),n=document.getElementById('main-nav');
 t.addEventListener('click',function(){var o=n.classList.toggle('open');t.setAttribute('aria-expanded',o);});
 </script>
-</body>
+<script src="assets/leaflet.js?v=1.9.4"></script><script>(function(){var fallback=document.getElementById("restaurant-map-fallback");if(!window.L){return;}try{var place=[42.584635,-82.953096];var map=L.map("restaurant-map",{scrollWheelZoom:false,zoomControl:true}).setView(place,15);var tiles=L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:19,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'});var loaded=false;tiles.on("tileload",function(){loaded=true;if(fallback){fallback.hidden=true;}});tiles.on("tileerror",function(){if(!loaded&&fallback){fallback.hidden=false;}});tiles.addTo(map);setTimeout(function(){if(document.querySelector(".leaflet-tile-loaded")&&fallback){fallback.hidden=true;}},1200);var icon=L.divIcon({className:"restaurant-pin",html:"<span></span>",iconSize:[28,28],iconAnchor:[14,26]});L.marker(place,{icon:icon,title:"Luciano's Italian Restaurant"}).addTo(map).bindPopup("<strong>Luciano's Italian Restaurant</strong><br>39091 Garfield Road, Clinton Township, MI 48038");}catch(e){if(fallback){fallback.hidden=false;}}})();</script></body>
 </html>
